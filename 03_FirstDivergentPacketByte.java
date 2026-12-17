@@ -1,7 +1,7 @@
 import java.util.Arrays;
 
 public class FirstDivergentPacketByte {
-    // Returns -1 if identical. If one array is a prefix, returns the shorter array's length.
+    
     public static int firstDiffIndex(byte[] primary, byte[] replica) {
         if (primary == null || replica == null)
             throw new IllegalArgumentException("Arrays cannot be null");
