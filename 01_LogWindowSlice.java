@@ -6,7 +6,7 @@ public class LogWindowSlice {
         if (start < 0 || start > end || start > samples.length) {
             throw new IllegalArgumentException("Invalid window range");
         }
-        return Arrays.copyOfRange(samples, start, end); // Pads beyond the array with 0.0
+        return Arrays.copyOfRange(samples, start, end); 
     }
 
     public static void main(String[] args) {
