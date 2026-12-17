@@ -11,7 +11,7 @@ public class BoundedInsertionPoint {
 
     public static void main(String[] args) {
         long[] timestamps = {10, 20, 30, 40, 50, 60};
-        System.out.println(findOrInsertionSlot(timestamps, 1, 5, 35)); // 3
-        System.out.println(findOrInsertionSlot(timestamps, 1, 5, 40)); // 3
+        System.out.println(findOrInsertionSlot(timestamps, 1, 5, 35)); 
+        System.out.println(findOrInsertionSlot(timestamps, 1, 5, 40)); 
     }
 }
